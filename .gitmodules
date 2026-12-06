@@ -1,0 +1,8 @@
+[submodule "pet-adoption-frontend"]
+	path = pet-adoption-frontend
+	url = https://github.com/abiddasurkar/pet-adoption-frontend.git
+	branch = main
+[submodule "pet-adoption-backend"]
+	path = pet-adoption-backend
+	url = https://github.com/abiddasurkar/pet-adoption-backend.git
+	branch = main
